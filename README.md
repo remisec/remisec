@@ -22,7 +22,6 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
 - **ai red teaming & agentic security:** PyRIT • MITRE ATLAS • OWASP LLM & Agentic Top 10 • Indirect & Cross-Prompt Injection • Agentic Tool-Use • MCP Hijacking • Multi-Agent Privilege Escalation • RAG Poisoning • Embedding Attacks
 - **ml internals:** PyTorch • HuggingFace • vLLM • ONNX • CUDA • LangGraph • MCP • Vector DBs
   </a>
-</p>
 ### verification
 - **public key:** https://github.com/remisec.gpg
 
