@@ -21,8 +21,12 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
 - **languages:** Python • C • C++ • Rust • Go • x86_64/arm64 Assembly • Bash • SQL
 - **ai red teaming & agentic security:** PyRIT • MITRE ATLAS • OWASP LLM & Agentic Top 10 • Indirect & Cross-Prompt Injection • Agentic Tool-Use • MCP Hijacking • Multi-Agent Privilege Escalation • RAG Poisoning • Embedding Attacks
 - **ml internals:** PyTorch • HuggingFace • vLLM • ONNX • CUDA • LangGraph • MCP • Vector DBs
-- **pentesting:** Active Directory/Kerberos Attacks • Cloud & IAM Exploitation • GraphQL/gRPC Exploitation • C2/Evasion • BloodHound • Nuclei • MITRE ATT&CK
-- **reverse engineering & exploit dev:** IDA Pro • Ghidra • Binary Ninja • GDB • Frida / Dynamic Instrumentation • Fuzzing • Memory Corruption • Kernel/Driver Analysis • Firmware Extraction
-- **tools:** Linux Internals • Docker • eBPF • Kubernetes Security • FastAPI • PostgreSQL • Redis • Git
   </a>
 </p>
+## Verification & Contact
+
+- **Email:** `remisecc@proton.me`
+- **X:** https://x.com/remisec_
+- **Public Key:** https://github.com/remisec.gpg
+
+> All audit reports, SARIF outputs, on-chain investigation briefs, and custody records are **SHA-256 hashed** and **signed with the Ed25519 GPG key above**.
