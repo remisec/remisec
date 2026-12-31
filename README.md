@@ -3,7 +3,7 @@
 
 ### about
 
-AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in **Pentesting**, **Reverse Engineering**, and **Exploit Development**. Focused on breaking LLM/multi-agent architectures and cloud-native infrastructure.
+AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in **Pentesting**, **Blockchain Forensics**, and **Exploit Development**. Focused on breaking LLM/multi-agent architectures and solve problems.
 
 <p>
   <a href="mailto:remisecc@proton.me">
