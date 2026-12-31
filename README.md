@@ -23,10 +23,7 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
 - **ml internals:** PyTorch • HuggingFace • vLLM • ONNX • CUDA • LangGraph • MCP • Vector DBs
   </a>
 </p>
-### verification & contact
-
-- **email:** remisecc@proton.me
-- **x:** https://x.com/remisec_
+### verification
 - **public key:** https://github.com/remisec.gpg
 
 > All audit reports, SARIF outputs, on-chain investigation briefs, and custody records are **SHA-256 hashed** and **signed with the  GPG key above**.
