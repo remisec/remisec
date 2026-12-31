@@ -6,7 +6,7 @@
 AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in **Pentesting**, **Reverse Engineering**, and **Exploit Development**. Focused on breaking LLM/multi-agent architectures and cloud-native infrastructure.
 
 <p>
-  <a href="mailto:33andyrm@gmail.com">
+  <a href="mailto:remisecc@proton.me">
     <img src="https://img.shields.io/badge/33andyrm@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" />
   </a>
 </p>
