@@ -7,7 +7,7 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
 
 <p>
   <a href="mailto:remisecc@proton.me">
-    <img src="https://img.shields.io/badge/33andyrm@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" />
+    <img src="https://img.shields.io/badge/remisecc@proton.me-0d1117?style=flat-square&logo=gmail&logoColor=ea4335" alt="Email" />
   </a>
 </p>
 
